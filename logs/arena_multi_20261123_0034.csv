@@ -1,0 +1,13 @@
+strategy,trades,wr,pf,equity,ret_pct,cagr,dd_pct,symbol
+Momentum Breakout,6,33.3,1.2,10129.63,1.3,1.2,-20.6,BTCUSDT
+EMA50/200 + ADX,1,0.0,0.0,9441.36,-5.6,-5.1,-5.6,BTCUSDT
+Buy & Hold,1,0.0,0.0,5395.77,-46.0,-43.2,0.0,BTCUSDT
+Mean Reversion,8,0.0,0.0,4855.56,-51.4,-48.4,-51.4,BTCUSDT
+Momentum Breakout,6,33.3,1.14,9813.43,-1.9,-1.7,-28.2,ETHUSDT
+EMA50/200 + ADX,1,0.0,0.0,9325.69,-6.7,-6.2,-6.7,ETHUSDT
+Mean Reversion,9,11.1,0.33,4365.29,-56.3,-53.2,-59.0,ETHUSDT
+Buy & Hold,1,0.0,0.0,4211.68,-57.9,-54.7,0.0,ETHUSDT
+EMA50/200 + ADX,1,0.0,0.0,9067.36,-9.3,-8.6,-9.3,SOLUSDT
+Momentum Breakout,6,16.7,0.65,7735.92,-22.6,-20.9,-29.1,SOLUSDT
+Mean Reversion,8,12.5,0.45,5651.14,-43.5,-40.7,-51.3,SOLUSDT
+Buy & Hold,1,0.0,0.0,3590.94,-64.1,-60.8,0.0,SOLUSDT
